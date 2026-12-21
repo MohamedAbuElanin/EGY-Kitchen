@@ -1,0 +1,594 @@
+[
+  {
+    "id": "ful",
+    "name": "Ful Medames",
+    "price": 55,
+    "category": "Breakfast & Ful",
+    "source": "طبق_فول_مدمس.jpg",
+    "description": "Slow-cooked fava beans with olive oil and lemon."
+  },
+  {
+    "id": "ful-tahini",
+    "name": "Ful with Tahini",
+    "price": 65,
+    "category": "Breakfast & Ful",
+    "source": "فول_مصرى_بالطحينة.jpg",
+    "description": "Egyptian fava beans served with creamy tahini."
+  },
+  {
+    "id": "taameya",
+    "name": "Taameya",
+    "price": 60,
+    "category": "Breakfast & Ful",
+    "source": "Tameya_Karoleen_Lindberg.jpg",
+    "description": "Crisp Egyptian fava bean patties with herbs."
+  },
+  {
+    "id": "taameya-sandwich",
+    "name": "Taameya Sandwich",
+    "price": 70,
+    "category": "Egyptian Street Food",
+    "source": "Tameya_sandwich_Karoleen_Lindberg.jpg",
+    "description": "Herbed taameya tucked into baladi bread."
+  },
+  {
+    "id": "sesame-taameya",
+    "name": "Sesame Taameya",
+    "price": 65,
+    "category": "Breakfast & Ful",
+    "source": "طبق_طعميه_بالسمسم.jpg",
+    "description": "Golden fava bean patties finished with sesame."
+  },
+  {
+    "id": "shakshuka",
+    "name": "Egyptian Shakshuka",
+    "price": 95,
+    "category": "Breakfast & Ful",
+    "source": "شكشوكه.jpg",
+    "description": "Eggs simmered in a spiced tomato sauce."
+  },
+  {
+    "id": "basturma-eggs",
+    "name": "Basturma & Eggs",
+    "price": 125,
+    "category": "Breakfast & Ful",
+    "source": "EgFoodScrEggsBastirma.jpg",
+    "description": "Scrambled eggs with thin slices of cured basturma."
+  },
+  {
+    "id": "egga",
+    "name": "Egyptian Egga",
+    "price": 85,
+    "category": "Breakfast & Ful",
+    "source": "Egga_(عجة_البيض_)_(cropped).jpg",
+    "description": "Herb-filled Egyptian omelette."
+  },
+  {
+    "id": "bessara",
+    "name": "Bessara",
+    "price": 65,
+    "category": "Breakfast & Ful",
+    "source": "البصارة.jpg",
+    "description": "A thick, herb-scented fava bean purée."
+  },
+  {
+    "id": "tomato-cheese",
+    "name": "Gebna Bel Tamateem",
+    "price": 65,
+    "category": "Breakfast & Ful",
+    "source": "جبنة_بالطماطم_هى_أكلة_بسيطة_اعتاد_عليها_البير_و_الصغير_من_مصر.JPG",
+    "description": "Fresh white cheese mixed with chopped tomato."
+  },
+  {
+    "id": "mesh",
+    "name": "Egyptian Mesh",
+    "price": 70,
+    "category": "Breakfast & Ful",
+    "source": "Mesh_001.JPG",
+    "description": "A small serving of traditionally aged, sharp Egyptian cheese."
+  },
+  {
+    "id": "roumy",
+    "name": "Roumy Cheese Plate",
+    "price": 85,
+    "category": "Breakfast & Ful",
+    "source": "Rumi,_similar_to_Parmigiano.jpg",
+    "description": "Slices of firm, aged Egyptian roumy cheese."
+  },
+  {
+    "id": "fava-breakfast",
+    "name": "Baladi Breakfast",
+    "price": 135,
+    "category": "Breakfast & Ful",
+    "source": "Fool_and_falafel.jpg",
+    "description": "Ful and taameya served together with baladi bread."
+  },
+  {
+    "id": "country-breakfast",
+    "name": "Country Breakfast",
+    "price": 175,
+    "category": "Breakfast & Ful",
+    "source": "Breakfast_in_the_Countryside.jpg",
+    "description": "A rural Egyptian breakfast spread of traditional staples."
+  },
+  {
+    "id": "lentil-soup",
+    "name": "Egyptian Lentil Soup",
+    "price": 70,
+    "category": "Rice & Sides",
+    "source": "EgFoodLentilSoup.jpg",
+    "description": "Warming lentil soup seasoned with cumin."
+  },
+  {
+    "id": "lentils-onions",
+    "name": "Adas Bel Ta'leya",
+    "price": 90,
+    "category": "Egyptian Classics",
+    "source": "عدس_بالتقليه.jpg",
+    "description": "Lentils topped with a fragrant garlic and onion tempering."
+  },
+  {
+    "id": "hummus-sham",
+    "name": "Hummus El Sham",
+    "price": 55,
+    "category": "Egyptian Street Food",
+    "source": "حلبسه.jpg",
+    "description": "Chickpeas in a tangy tomato broth with lemon."
+  },
+  {
+    "id": "baba-ghanoush",
+    "name": "Egyptian Baba Ghanoush",
+    "price": 65,
+    "category": "Rice & Sides",
+    "source": "Baba-Ghannoush.JPG",
+    "description": "Smoky roasted aubergine dip with tahini."
+  },
+  {
+    "id": "pickled-eggplant",
+    "name": "Pickled Aubergine",
+    "price": 50,
+    "category": "Rice & Sides",
+    "source": "طبق_بتنجان_مخلل_بالدقه.jpg",
+    "description": "Aubergine pickles seasoned with garlic and spices."
+  },
+  {
+    "id": "torshi",
+    "name": "Torshi Pickles",
+    "price": 40,
+    "category": "Rice & Sides",
+    "source": "Torshi_Karoleen_Lindberg.jpg",
+    "description": "A colourful serving of Egyptian mixed pickles."
+  },
+  {
+    "id": "baladi-salad",
+    "name": "Salata Baladi",
+    "price": 45,
+    "category": "Rice & Sides",
+    "source": "طبق_سلطة_بلدى.jpg",
+    "description": "Chopped tomatoes, cucumber and herbs with lemon."
+  },
+  {
+    "id": "tomato-arugula",
+    "name": "Tomato & Gargeer Salad",
+    "price": 45,
+    "category": "Rice & Sides",
+    "source": "طبق_طماطم_بالجرجير.jpg",
+    "description": "Fresh tomatoes and peppery arugula."
+  },
+  {
+    "id": "fried-cauliflower",
+    "name": "Fried Cauliflower",
+    "price": 75,
+    "category": "Rice & Sides",
+    "source": "قرنبيط_مقلي.jpg",
+    "description": "Golden cauliflower florets with Egyptian spices."
+  },
+  {
+    "id": "roast-corn",
+    "name": "Charcoal Corn",
+    "price": 40,
+    "category": "Egyptian Street Food",
+    "source": "Traditional_Corn_Roasting_over_Hot_Embers_in_Egypt.jpg",
+    "description": "Corn roasted over hot charcoal."
+  },
+  {
+    "id": "lupini",
+    "name": "Termis",
+    "price": 45,
+    "category": "Egyptian Street Food",
+    "source": "EgFoodLupines.jpg",
+    "description": "Salted lupini beans with cumin and lemon."
+  },
+  {
+    "id": "sambousek",
+    "name": "Egyptian Sambousek",
+    "price": 85,
+    "category": "Egyptian Street Food",
+    "source": "Sambousek_(4009290205).jpg",
+    "description": "Small pastry parcels with a savoury filling."
+  },
+  {
+    "id": "cabbage-mahshi",
+    "name": "Stuffed Cabbage",
+    "price": 135,
+    "category": "Mahashi & Casseroles",
+    "source": "Mahshi_koromb.jpg",
+    "description": "Tender cabbage rolls filled with rice and herbs."
+  },
+  {
+    "id": "courgette-meat",
+    "name": "Kousa Bel Lahma",
+    "price": 155,
+    "category": "Mahashi & Casseroles",
+    "source": "طبق_كوسه_باللحم.jpg",
+    "description": "Zucchini cooked with meat in a tomato sauce."
+  },
+  {
+    "id": "okra-meat",
+    "name": "Bamia with Beef",
+    "price": 210,
+    "category": "Mahashi & Casseroles",
+    "source": "بامية_بطاطس_ارز_لحمه_عيش.jpg",
+    "description": "Okra and beef served with rice and potatoes."
+  },
+  {
+    "id": "green-beans",
+    "name": "Fasolia & Potatoes",
+    "price": 145,
+    "category": "Mahashi & Casseroles",
+    "source": "فاصوليا_بالبطاطس_هى_اكلة_شعبية_مصرية_تحتوى_على_طماطم_وفاصوليا_وبطاطس_ويمكن_اضافة_قطع_من_اللحم_بها.JPG",
+    "description": "Green beans and potatoes slow-cooked in tomato sauce."
+  },
+  {
+    "id": "rice-courgette",
+    "name": "Rice with Zucchini & Beef",
+    "price": 185,
+    "category": "Mahashi & Casseroles",
+    "source": "طبق_أرز_بالكوسه_واللحم.jpg",
+    "description": "Rice served with zucchini and tender beef."
+  },
+  {
+    "id": "moussaka",
+    "name": "Egyptian Moussaka",
+    "price": 150,
+    "category": "Mahashi & Casseroles",
+    "source": "Egyptian-Musakaa-Musa3a.jpg",
+    "description": "Baked aubergine in a rich tomato sauce."
+  },
+  {
+    "id": "sweet-potato-bechamel",
+    "name": "Sweet Potato Béchamel",
+    "price": 155,
+    "category": "Mahashi & Casseroles",
+    "source": "بطاطا_بشاميل.jpg",
+    "description": "Baked sweet potato with a creamy béchamel topping."
+  },
+  {
+    "id": "liver-gizzard-tagine",
+    "name": "Liver & Gizzard Tagine",
+    "price": 185,
+    "category": "Regional Dishes",
+    "source": "طاجن_مصرى_بالكبد_و_القوانص.jpg",
+    "description": "Oven-cooked chicken liver and gizzards with spices."
+  },
+  {
+    "id": "kishk",
+    "name": "Egyptian Kishk",
+    "price": 105,
+    "category": "Regional Dishes",
+    "source": "Kishk.JPG",
+    "description": "A traditional creamy kishk preparation."
+  },
+  {
+    "id": "kersha",
+    "name": "Kersha Stew",
+    "price": 175,
+    "category": "Regional Dishes",
+    "source": "Egyptian_Kersha.jpg",
+    "description": "Slow-cooked Egyptian tripe stew."
+  },
+  {
+    "id": "turkey-rice",
+    "name": "Turkey with Rice Bel Khalta",
+    "price": 285,
+    "category": "Regional Dishes",
+    "source": "EgyptianTurkeyAndRiceBelKhalta_PhotoByWaelNawara.jpg",
+    "description": "Roast turkey with Egyptian rice bel khalta."
+  },
+  {
+    "id": "stuffed-chicken",
+    "name": "Stuffed Chicken with Rice",
+    "price": 295,
+    "category": "Regional Dishes",
+    "source": "دجاج_محشي_أرز_بالخلطة.jpg",
+    "description": "Chicken stuffed with seasoned rice."
+  },
+  {
+    "id": "roast-chicken-potato",
+    "name": "Oven Chicken & Potatoes",
+    "price": 225,
+    "category": "Chicken Meals",
+    "source": "دجاج_مشوي_مع_بطاطس_بالفرن.jpg",
+    "description": "Roast chicken with oven-baked potatoes."
+  },
+  {
+    "id": "chicken-soup",
+    "name": "Chicken Soup",
+    "price": 75,
+    "category": "Chicken Meals",
+    "source": "شوربه_فراخ.jpg",
+    "description": "A comforting bowl of traditional chicken broth."
+  },
+  {
+    "id": "duck-orange",
+    "name": "Duck with Orange",
+    "price": 340,
+    "category": "Regional Dishes",
+    "source": "بط_بالبرتقال.jpg",
+    "description": "Roast duck served with orange."
+  },
+  {
+    "id": "fried-duck",
+    "name": "Egyptian Fried Duck",
+    "price": 320,
+    "category": "Regional Dishes",
+    "source": "Fried_Duck.JPG",
+    "description": "Duck cooked until crisp and golden."
+  },
+  {
+    "id": "pigeon",
+    "name": "Hamam Mahshi",
+    "price": 325,
+    "category": "Regional Dishes",
+    "source": "Hamam_mahshi.jpg",
+    "description": "Traditional pigeon stuffed with seasoned rice."
+  },
+  {
+    "id": "fish-stew",
+    "name": "Oven Fish Tray",
+    "price": 235,
+    "category": "Fish & Seafood",
+    "source": "Egyptian_fish_stew.jpg",
+    "description": "Fish baked in a tray with aromatic seasoning."
+  },
+  {
+    "id": "seafood-tagine",
+    "name": "Alexandrian Seafood Platter",
+    "price": 265,
+    "category": "Fish & Seafood",
+    "source": "سمك_الاسكندرية.jpg",
+    "description": "A selection of seafood served Alexandrian style."
+  },
+  {
+    "id": "grilled-mullet",
+    "name": "Grilled Fish with Lemon",
+    "price": 245,
+    "category": "Fish & Seafood",
+    "source": null,
+    "description": "Grilled fish served with lemon."
+  },
+  {
+    "id": "fish-lemon",
+    "name": "Roasted Fish with Lemon",
+    "price": 235,
+    "category": "Fish & Seafood",
+    "source": null,
+    "description": "Oven-roasted fish with lemon slices."
+  },
+  {
+    "id": "grilled-shrimp",
+    "name": "Dahab Shrimp Platter",
+    "price": 275,
+    "category": "Fish & Seafood",
+    "source": "Shrimps_Dahab.JPG",
+    "description": "A coastal-style serving of shrimp."
+  },
+  {
+    "id": "sayadeya",
+    "name": "Sayadeya Fish",
+    "price": 255,
+    "category": "Fish & Seafood",
+    "source": "Sayadiyah_Fish.jpg",
+    "description": "Fish served with fragrant caramelised onion rice."
+  },
+  {
+    "id": "samak-mashwi",
+    "name": "Samak Mashwi",
+    "price": 235,
+    "category": "Fish & Seafood",
+    "source": "Samak_mashwi.jpg",
+    "description": "Traditional Egyptian grilled whole fish."
+  },
+  {
+    "id": "sengari",
+    "name": "Samak Sengari",
+    "price": 255,
+    "category": "Fish & Seafood",
+    "source": "السمك_السنجاري.jpg",
+    "description": "Butterflied fish baked with tomato and aromatic vegetables."
+  },
+  {
+    "id": "fried-fish",
+    "name": "Fried Fish",
+    "price": 225,
+    "category": "Fish & Seafood",
+    "source": null,
+    "description": "Golden fried fish served with lemon."
+  },
+  {
+    "id": "spicy-shrimp",
+    "name": "Spicy Shrimp",
+    "price": 265,
+    "category": "Fish & Seafood",
+    "source": "جمبري_حار.jpg",
+    "description": "Shrimp cooked with garlic and chilli."
+  },
+  {
+    "id": "shrimp-pasta",
+    "name": "Egyptian Shrimp Pasta",
+    "price": 195,
+    "category": "Regional Dishes",
+    "source": "Egyptian_food_Pasta_with_Shrimp.jpg",
+    "description": "Pasta prepared with shrimp and Egyptian seasoning."
+  },
+  {
+    "id": "chicken-molokhia-table",
+    "name": "Chicken, Rice & Molokhia",
+    "price": 225,
+    "category": "Chicken Meals",
+    "source": "فراخ_متحمره_و_رز_بالشعريه_وملوخيه.jpg",
+    "description": "Roast chicken with molokhia and vermicelli rice."
+  },
+  {
+    "id": "baladi-loaf",
+    "name": "Baladi Bread Basket",
+    "price": 35,
+    "category": "Egyptian Bakery",
+    "source": "Egyptian_Fresh_Bread.jpg",
+    "description": "A basket of traditional Egyptian baladi loaves."
+  },
+  {
+    "id": "sun-bread",
+    "name": "Eish Shamsi",
+    "price": 55,
+    "category": "Egyptian Bakery",
+    "source": "العيش_الشمسي.png",
+    "description": "Upper Egyptian sun-risen bread."
+  },
+  {
+    "id": "feteer",
+    "name": "Egyptian Feteer",
+    "price": 125,
+    "category": "Egyptian Bakery",
+    "source": "Egyptian-feteer.jpg",
+    "description": "Flaky layered Egyptian pastry."
+  },
+  {
+    "id": "cheese-feteer",
+    "name": "Baladi Feteer",
+    "price": 165,
+    "category": "Egyptian Bakery",
+    "source": "فطير_بلدي.jpg",
+    "description": "Traditional flaky Egyptian country pastry."
+  },
+  {
+    "id": "fellahi-feteer",
+    "name": "Fellahi Feteer",
+    "price": 145,
+    "category": "Egyptian Bakery",
+    "source": "فطيرة_فلاحى_بالسمن_البلدى.jpg",
+    "description": "Country-style layered pastry brushed with ghee."
+  },
+  {
+    "id": "aswan-fitir",
+    "name": "Aswan Fitir",
+    "price": 135,
+    "category": "Egyptian Bakery",
+    "source": "Flickr_-_Gaspa_-_Aswan,_Fitir_da_Biti.jpg",
+    "description": "A regional Aswan-style pastry."
+  },
+  {
+    "id": "sambousek-baked",
+    "name": "Baked Sambousek",
+    "price": 90,
+    "category": "Egyptian Bakery",
+    "source": "Sambousek.JPG",
+    "description": "A serving of small golden savoury pastries."
+  },
+  {
+    "id": "kahk",
+    "name": "Eid Kahk",
+    "price": 95,
+    "category": "Desserts",
+    "source": "Ka3ek.JPG",
+    "description": "Traditional powdered sugar Egyptian Eid cookies."
+  },
+  {
+    "id": "qatayef",
+    "name": "Egyptian Qatayef",
+    "price": 85,
+    "category": "Desserts",
+    "source": "قطايف_مصرية.jpg",
+    "description": "Folded pancakes with a sweet filling and syrup."
+  },
+  {
+    "id": "konafa-cream",
+    "name": "Konafa with Cream",
+    "price": 105,
+    "category": "Desserts",
+    "source": "EgyptianKonafaWithCream_PhotoByWaelNawaraKonafa.jpg",
+    "description": "Golden shredded pastry filled with cream."
+  },
+  {
+    "id": "baklava",
+    "name": "Egyptian Baklava",
+    "price": 95,
+    "category": "Desserts",
+    "source": "EgFoodBaqlawa.jpg",
+    "description": "Layered pastry with nuts and syrup."
+  },
+  {
+    "id": "petit-four",
+    "name": "Petit Fours",
+    "price": 90,
+    "category": "Desserts",
+    "source": "EgFoodPetitsFours1.jpg",
+    "description": "Assorted small Egyptian butter biscuits."
+  },
+  {
+    "id": "fakhfakhina",
+    "name": "Fakhfakhina",
+    "price": 105,
+    "category": "Desserts",
+    "source": "Fakhfakhina.jpg",
+    "description": "Egyptian mixed fruit dessert."
+  },
+  {
+    "id": "asida",
+    "name": "Bedouin Asida",
+    "price": 85,
+    "category": "Desserts",
+    "source": "عصيدة_بدو_مطروح.jpg",
+    "description": "A traditional Matrouh-style sweet porridge."
+  },
+  {
+    "id": "ramadan-sweets",
+    "name": "Ramadan Sweets Platter",
+    "price": 145,
+    "category": "Desserts",
+    "source": "حلويات_رمضان.jpg",
+    "description": "An assorted selection of Egyptian Ramadan sweets."
+  },
+  {
+    "id": "eid-cookies",
+    "name": "Eid Cookie Plate",
+    "price": 95,
+    "category": "Desserts",
+    "source": "الكحك_المصري.jpg",
+    "description": "Egyptian Eid cookies served with powdered sugar."
+  },
+  {
+    "id": "rice-milk",
+    "name": "Roz Bel Laban",
+    "price": 75,
+    "category": "Desserts",
+    "source": "أرز_باللبن.jpg",
+    "description": "Egyptian rice pudding with milk and a golden topping."
+  },
+  {
+    "id": "egyptian-tea",
+    "name": "Egyptian Tea",
+    "price": 35,
+    "category": "Drinks",
+    "source": null,
+    "description": "Strong Egyptian black tea served hot."
+  },
+  {
+    "id": "rokak",
+    "name": "Rokak",
+    "price": 175,
+    "category": "Egyptian Bakery",
+    "source": "Rokak_2.jpg",
+    "description": "Layered Egyptian pastry baked with seasoned minced meat."
+  }
+]
